@@ -1,0 +1,23 @@
+{
+  "short_name": "Chris AI",
+  "name": "AI Recycling Assistant Chris",
+  "description": "An interactive AI avatar, Chris, designed for a recycling initiative. Ask any questions about recycling, and Chris will provide friendly and helpful answers to guide you towards a greener lifestyle.",
+  "icons": [
+    {
+      "src": "https://lh3.googleusercontent.com/d/19BvgUz4yT7e0ZcxQC3rBA73xwUsVovf-",
+      "sizes": "192x192",
+      "type": "image/webp",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://lh3.googleusercontent.com/d/19BvgUz4yT7e0ZcxQC3rBA73xwUsVovf-",
+      "sizes": "512x512",
+      "type": "image/webp",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#4ade80",
+  "background_color": "#e0f2f1"
+}
